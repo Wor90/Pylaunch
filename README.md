@@ -91,7 +91,7 @@ PyLaunch/
 ### Step 1 — Clone the repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/PyLaunch.git
+https://github.com/Wor90/Pylaunch.git
 cd PyLaunch
 ```
 
